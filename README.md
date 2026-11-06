@@ -83,6 +83,16 @@ docker exec kafka /opt/kafka/bin/kafka-get-offsets.sh --bootstrap-server kafka:9
 docker compose -f infra/docker-compose.yml down
 ```
 
+## Validation du cluster
+
+Interface Spark : 2 workers ALIVE, application PythonPi terminée.
+
+![Spark Master](docs/screenshots/spark-master-ui.png)
+
+Interface HDFS : NameNode actif, 2 DataNodes vivants, 0 mort.
+
+![HDFS NameNode](docs/screenshots/hdfs-namenode-ui.png)
+
 ## Équipe
 
 Aatae Zahidi,Zineb Mardey,Salma Mimiss.
