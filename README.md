@@ -85,4 +85,4 @@ docker compose -f infra/docker-compose.yml down
 
 ## Équipe
 
-À compléter : noms des 4 membres et contributions.
+Aatae Zahidi,Zineb Mardey,Salma Mimiss.
